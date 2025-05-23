@@ -26,3 +26,9 @@ form.addEventListener("submit" , function add (event){
     form.reset();
 });
 
+// let dels = document.querySelectorAll(".btn-rem");
+// for (del of dels){
+//     del.addEventListener("click", function remove(){
+//         ul.removeChild(this.parentElement);
+//     });
+// }
