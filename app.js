@@ -17,7 +17,7 @@ form.addEventListener("submit" , function add (event){
     task.classList.add("todo");
     task.append(rem);
     task.style.display = "flex";
-    task.style.justifyContent = "space-between"
+    task.style.justifyContent = "space-between";
     task.style.alignItems = "center";
     ul.appendChild(task);  
     rem.addEventListener("click" , function remove(){
@@ -26,9 +26,9 @@ form.addEventListener("submit" , function add (event){
     form.reset();
 });
 
-// let dels = document.querySelectorAll(".btn-rem");
-// for (del of dels){
-//     del.addEventListener("click", function remove(){
-//         ul.removeChild(this.parentElement);
-//     });
-// }
+// ul.addEventListener("click" , function remove(event){
+//    if(event.target.nodeName == "BUTTON"){
+//      let parent = event.target.parentElement
+//      parent.remove();
+//    }
+// });
