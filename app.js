@@ -17,6 +17,7 @@ form.addEventListener("submit" , function add (event){
     task.classList.add("todo");
     task.append(rem);
     task.style.display = "flex";
+    task.style.justifyContent = "space-between"
     task.style.alignItems = "center";
     ul.appendChild(task);  
     rem.addEventListener("click" , function remove(){
