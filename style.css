@@ -1,58 +1,66 @@
-*{
+* {
     margin: 0;
     padding: 0;
     font-family: Montserrat;
     background-color: #FDFBFF;
-    
-    
+
+
 }
-ul{
+
+ul {
     list-style: none;
 }
-body{
+
+body {
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: flex-start;
-   
+
 }
-.main{
+
+.main {
     display: flex;
     flex-direction: column;
     width: 100%;
     justify-content: center;
     align-items: center;
 }
-form{
+
+form {
     margin-top: 70px;
     width: 350px;
     padding: 15px;
-    border:1px solid black;
+    border: 1px solid black;
     transform: scale(1.1);
     display: flex;
     justify-content: center;
     border-radius: 9px;
-    background-color:#e9dff2;
+    background-color: #e9dff2;
 }
-.heading{
+
+.heading {
     margin-top: 30px;
 }
-.todo{
-    padding: 5px;
-    border: 1px solid black;
-    margin-top: 70px;
+
+.todo {
+    height: 30px;
     width: 350px;
+    border: 1px solid black;
+
     padding: 10px;
     border-radius: 5px;
-    margin-bottom: -40px;
+    margin-bottom: 10px;
 
 }
-.mb-3{
+
+.mb-3 {
     margin: 10px;
     display: inline-block;
     background-color: #e9dff2;
 }
-#Add{
+
+#Add {
     /* transform: scale(1.5); */
     border: 0.25px solid black;
     height: 29px;
@@ -60,9 +68,10 @@ form{
     border-radius: 3px;
     background-color: rgb(229, 194, 235);
 }
-button{
+
+.btn {
     border: none;
-    background-color:#A14AE8;
+    background-color: #A14AE8;
     color: white;
     height: 35px;
     width: 100px;
@@ -70,6 +79,23 @@ button{
     top: 25px;
     border-radius: 5px;
 }
-label.form-label{
+
+label.form-label {
     background-color: #e9dff2;
+}
+
+.btn-rem {
+    border: none;
+    background-color: #A14AE8;
+    color: white;
+    height: 35px;
+    width: 90px;
+    position: absolute;
+    left: 41.7rem;
+    border-radius: 5px;
+
+}
+
+.status {
+    margin-top: 70px;
 }

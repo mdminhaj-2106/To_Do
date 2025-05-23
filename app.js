@@ -6,9 +6,22 @@ let tasks = [];
 form.addEventListener("submit" , function add (event){
     event.preventDefault();
     let task = document.createElement("li");
-    task.innerText = inp.value;
+    let rem = document.createElement("button");
+    rem.innerText = "Remove";
+    rem.classList.add("btn-rem");
+    let para = document.createElement("p");
+    para.innerText = inp.value;
+    
+    task.appendChild(para);
     tasks.push(inp.value);
     task.classList.add("todo");
+    task.append(rem);
+    task.style.display = "flex";
+    task.style.alignItems = "center";
     ul.appendChild(task);  
+    rem.addEventListener("click" , function remove(){
+        ul.removeChild(this.parentElement);
+    });
     form.reset();
 });
+
